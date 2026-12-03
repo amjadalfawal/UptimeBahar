@@ -29,10 +29,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/erp.bahargroup.net.ico",
     "slug": "bahar-erp",
     "status": "down",
-    "uptime": "55.52%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "95.11%",
-    "uptimeMonth": "98.87%",
+    "uptime": "55.51%",
+    "uptimeDay": "92.23%",
+    "uptimeWeek": "94.00%",
+    "uptimeMonth": "98.62%",
     "uptimeYear": "60.03%",
     "time": 1582,
     "timeDay": 0,
@@ -191,7 +191,7 @@
       "2026-10-28": 440,
       "2026-10-27": 349,
       "2026-11-29": 493,
-      "2026-12-03": 0
+      "2026-12-03": 112
     }
   },
   {
@@ -209,7 +209,7 @@
     "timeDay": 2734,
     "timeWeek": 3471,
     "timeMonth": 2948,
-    "timeYear": 2770,
+    "timeYear": 2771,
     "dailyMinutesDown": {
       "2026-01-28": 32,
       "2026-02-12": 58,
